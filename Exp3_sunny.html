@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Online Shopping</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+  }
+  header {
+    background-color: #202d3d;
+    color: white;
+    padding: 15px 20px;
+  }
+  header h1 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: inline-block;
+  }
+  header input[type="text"] {
+    margin-left: 20px;
+    padding: 3px 5px;
+    font-size: 0.75rem;
+    border: none;
+    border-radius: 1px;
+  }
+  nav {
+    background-color: #34455b;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 10px 0;
+    font-size: 0.85rem;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 8px;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  main {
+    max-width: 1200px;
+    margin: 30px auto 50px;
+    padding: 0 20px;
+  }
+  main h2 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 30px;
+  }
+  .products {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .product-card {
+    background-color: white;
+    width: 260px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 20px;
+    text-align: center;
+    box-shadow: none;
+  }
+  .product-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    height: 80%;
+    object-fit: cover;
+    
+  }
+  .product-card b {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .product-card span {
+    color: #2a6ce0;
+    font-size: 0.85rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  footer {
+    background-color: #202d3d;
+    color: white;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Online Shopping</h1>
+  <input type="text" placeholder="Search for products" />
+</header>
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Electronics</a>
+  <a href="#">Fashion</a>
+  <a href="#">Home & Kitchen</a>
+  <a href="#">Books</a>
+  <a href="#">More</a>
+</nav>
+<main>
+  <h2>Featured Products</h2>
+  <div class="products">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/17/96/11/179611c04b6bbb22b756d98b26e4d070.jpg" alt="Product 1" />
+      <b>Product 1</b>
+      <span>$29.99</span>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/5f/cb/1e/5fcb1ed845554ec50b6a18ca3cb0a79d.jpg" alt="Product 2" />
+      <b>Product 2</b>
+      <span>$49.99</span>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/25/97/6e/25976eb2e8e90cf7d5ef2a86c15e04c5.jpg" alt="Product 3" />
+      <b>Product 3</b>
+      <span>$19.99</span>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/93/80/4a/93804a94d54ff275d43d82a8072e7ef6.jpg" alt="Product 4" />
+      <b>Product 4</b>
+      <span>$99.99</span>
+    </div>
+  </div>
+</main>
+<footer>
+  © 2024 Online Shopee. All rights reserved.
+</footer>
+</body>
+</html>

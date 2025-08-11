@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1" />
+ <title>Simple E-Commerce</title>
+ <style>
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ font-family: Arial, sans-serif;
+ }
+ body {
+ display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+ }
+ nav {
+ background-color: #333;
+ color: white;
+ padding: 1rem 2rem;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+ nav .logo {
+ font-size: 1.5rem;
+ font-weight: bold;
+ }
+ nav ul {
+ list-style: none;
+ display: flex;
+ gap: 1.5rem;
+ }
+ nav ul li a {
+ color: white;
+ text-decoration: none;
+ font-weight: 500;
+ transition: color 0.3s ease;
+ }
+ nav ul li a:hover {
+ color: #ff6600;
+ }
+ main {
+ flex: 1;
+ padding: 2rem;
+ background-color: #f4f4f4;
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 2rem;
+ }
+ .product {
+ background-color: white;
+ height: fit-content;
+ padding: 1rem;
+ border-radius: 8px;
+ box-shadow: 0 0 6px rgba(0,0,0,0.1);
+ text-align: center;
+ }
+ .product img {
+ max-width: 100%;
+ height: 150px;
+ object-fit: contain;
+ margin-bottom: 1rem;
+ }
+ .product h3 {
+ margin-bottom: 0.5rem;
+ font-size: 1.2rem;
+ }
+ .product p {
+ color: #666;
+ margin-bottom: 1rem;
+ }
+ .product button {
+ background-color: #ff6600;
+ color: white;
+ border: none;
+ padding: 0.5rem 1rem;
+ border-radius: 4px;
+ cursor: pointer;
+ font-weight: bold;
+ transition: background-color 0.3s ease;
+ }
+ .product button:hover {
+ background-color: #e65c00;
+ }
+ footer {
+ background-color: #333;
+ color: white;
+ text-align: center;
+ padding: 1rem 2rem;
+ font-size: 0.9rem;
+ }
+ </style>
+</head>
+<body>
+ <nav>
+ <div class="logo">ShopEasy</div>
+ <ul>
+ <li><a href="#">Home</a></li>
+ <li><a href="#">Products</a></li>
+ <li><a href="#">About</a></li>
+ <li><a href="#">Contact</a></li>
+ </ul>
+ </nav>
+ <main>
+ <div class="product">
+ <img src="data:image/webp;base64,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" alt="Product 1" />
+ <h3>Samsung Galaxy S24 Ultra</h3>
+ <p>$17896.99</p>
+ <button>Add to Cart</button>
+ </div>
+ <div class="product">
+ <img src="https://m.media-amazon.com/images/I/514jmpnuR1L.jpg" alt="Product 2" />
+ <h3>Robot Toy</h3>
+ <p>$2569.99</p>
+ <button>Add to Cart</button>
+ </div>
+ <div class="product">
+ <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQOxKXRqhcuEhP73Nn8pxjwhTVernHDMPGFtZdR4gyqS4ZvvaLTz7xxcY_qOKhUqxRHNxCgWgWOmWVBOfJW-ZxK0PCzstSLvbJQdRgUTKZ4Xkbv9jf2UT__Lv5afIuZDA&usqp=CAc" alt="Product 3" />
+ <h3>Lenovo LOQ</h3>
+ <p>$36549.99</p>
+ <button>Add to Cart</button>
+ </div>
+ <div class="product">
+ <img
+src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS3qVYdADWESElOSXMPrNJFgzZPROKtpwT44lYAc9MSloToFHpphGRsxUNL_KQDCRpfP8fXZRVut_JHQFDf_WzRhfDrfdmfVc_o8ZaXFjbaZ_uk2CuTXq0QiS2-XteLcNyMDWXoRT8&usqp=CAc"
+alt="Product 4" />
+ <h3>Lenovo Legion Pro</h3>
+ <p>$49865.99</p>
+ <button>Add to Cart</button>
+ </div>
+ </main>
+ <footer>
+ &copy; 2025 ShopEasy. All rights reserved.
+ </footer>
+</body>
+</html>

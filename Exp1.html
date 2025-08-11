@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akshat Madheshiya Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background-image: url('portfolio_img.jpeg');
+            background-size: cover;
+            color: whitesmoke;
+        }
+
+        header {
+            margin: 180px 0 50px 150px;
+            font-size: 64px;
+            font-weight: bold;
+            text-shadow: 2px 2px 6px black;
+        }
+
+        nav {
+            margin-left: 180px;
+            margin-bottom: 50px;
+        }
+
+        button {
+            margin-right: 15px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            background-color: black;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            color: whitesmoke;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover,
+        button.active {
+            background-color: blueviolet;
+        }
+
+        section {
+            display: none;
+            max-width: 900px;
+            margin: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 20px;
+            padding: 30px;
+            color: black;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        .basic-container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            border-radius: 20px;
+            background-color: rgba(169, 182, 240, 0.9);
+            padding: 20px;
+        }
+
+        .photo {
+            width: 250px;
+            height: 300px;
+            border-radius: 20px;
+            border: 2px solid black;
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .details p {
+            margin-left: 30px;
+            font-size: 18px;
+            line-height: 1.5;
+            color: black;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 20px;
+            background-color: whitesmoke;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 12px 20px;
+            border: 1px solid #000;
+            text-align: left;
+        }
+
+        th {
+            background-color: blueviolet;
+            color: white;
+        }
+
+        .others-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background-color: bisque;
+            border: 2px solid black;
+            border-radius: 20px;
+            padding: 20px;
+            flex: 1 1 400px;
+            max-width: 450px;
+            color: black;
+        }
+
+        h3 {
+            text-align: center;
+        }
+
+        ul {
+            padding-left: 40px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .box p {
+            font-size: 18px;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <header>Shyam Gupta Portfolio</header>
+    </center>
+    <nav>
+        <button id="btnBasic" class="active">Basic</button>
+        <button id="btnAcademic">Academic</button>
+        <button id="btnOthers">Others</button>
+    </nav>
+    <section id="basic" class="active">
+        <h2 style="color:black; text-align:center;">Personal Details</h2>
+        <div class="basic-container">
+            <div class="photo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaUqSojztqZnRXSFvvlm_sX78WOWk7w4ZNxQ&s"
+                    alt="Passport Photo" />
+            </div>
+            <div class="details">
+                <p><strong>Name:</strong> Shyam Gupta </p>
+                <p><strong>Moodle ID:</strong> 23104114</p>
+                <p><strong>Branch:</strong> Information Technology (IT)</p>
+                <p><strong>Class:</strong> TE-A</p>
+                <p><strong>DOB:</strong> 25/09/2004</p>
+                <p><strong>Email:</strong> 23104114@apsit.edu.in</p>
+                <p><strong>Address:</strong> Mumbai </p>
+            </div>
+        </div>
+    </section>
+    <section id="academic">
+        <h2 style="text-align:center; color:black;">Academic Details</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Exam</th>
+                    <th>Marks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SSC</td>
+                    <td>99%</td>
+                </tr>
+                <tr>
+                    <td>HSC</td>
+                    <td>99%</td>
+                </tr>
+                <tr>
+                    <td>CET</td>
+                    <td>99 Percentile</td>
+                </tr>
+                <tr>
+                    <td>SEM1</td>
+                    <td>9.44 CGPA</td>
+                </tr>
+                <tr>
+                    <td>SEM2</td>
+                    <td>9.30 CGPA</td>
+                </tr>
+                <tr>
+                    <td>SEM3</td>
+                    <td>9.48 CGPA</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="others">
+        <h2 style="text-align:center; color:black;">Other Details</h2>
+        <div class="others-container">
+            <div class="box">
+                <h3>AICTE Internships</h3>
+                <ul>
+                    <li>Cohort6 - Juniper Networking</li>
+                    <li>Cohort7 - Blue Prism</li>
+                    <li>Cohort8 - Palo Alto Cybersecurity</li>
+                    <li>Cohort9 - Google AI-ML</li>
+                    <li>Cohort10 - Web Full Stack</li>
+                    <li>Cohort11 - Z-Scalar Networking</li>
+                    <li>Cohort12 - Python Full Stack</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Mini Project Details</h3>
+                <p>1. Courier Management System</p>
+                <p>2. Ocean Guard - An approach for awareness to clean oceans</p>
+            </div>
+        </div>
+    </section>
+    <script>
+        const btnBasic = document.getElementById('btnBasic');
+        const btnAcademic = document.getElementById('btnAcademic');
+        const btnOthers = document.getElementById('btnOthers');
+        const sectionBasic = document.getElementById('basic');
+        const sectionAcademic = document.getElementById('academic');
+        const sectionOthers = document.getElementById('others');
+
+        function showSection(section) {
+            sectionBasic.classList.remove('active');
+            sectionAcademic.classList.remove('active');
+            sectionOthers.classList.remove('active');
+            btnBasic.classList.remove('active');
+            btnAcademic.classList.remove('active');
+            btnOthers.classList.remove('active');
+
+            section.classList.add('active');
+        }
+
+        btnBasic.addEventListener('click', () => {
+            showSection(sectionBasic);
+            btnBasic.classList.add('active');
+        });
+
+        btnAcademic.addEventListener('click', () => {
+            showSection(sectionAcademic);
+            btnAcademic.classList.add('active');
+        });
+
+        btnOthers.addEventListener('click', () => {
+            showSection(sectionOthers);
+            btnOthers.classList.add('active');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+    <center><h1 class="header"> Placement Form</h1></center>
+    
+   <form id="PLACEMENT">
+    <fieldset>
+        <legend>
+            <h3 class="personal-details">Personal Details</h3>
+        </legend>
+    <label>Enter User Name:</label>
+    <input type="text"
+placeholder="Enter your name" id ="name" required autofocus><br><br>
+    <div>Gender:
+        <input type="radio" name="Gender" id="genger" value="Male">
+        <label1 for="genger">Male</label1>
+        <input type="radio" name="Gender" id="male" value="Female">
+        <label2 for="male">Female</label2>
+        <input type="radio" name="Gender" id="female" value="Other">
+        <label3 for="female">Other</label3><br><br>
+        Email Id : <input type="email"
+placeholder="Enter your Email Id" id ="email" required autofocus><br><br>
+        Address<br>
+        
+        <textarea placeholder=""></textarea><br><br>
+        
+Enter Your Password : <input type="password"
+placeholder="Enter your Password" id ="password" required autofocus><br><br>
+Enter Confirmed Password : <input type="password"
+placeholder="Enter your Confirmed Password" id ="password" required autofocus> 
+</div>
+</fieldset>
+   </form> 
+   <br>
+   <form>
+    <div id="d1">
+        <fieldset>
+            <legend>
+                <h3>Academic Information</h3>
+            </legend>
+            Last Year Percenbtage : <input type="text"
+placeholder="Enter your Percentage" id ="abc" required autofocus><br><br>
+            <div>
+                Course Interested in 
+                <input type="checkbox" id="abc3" name="course"> python
+                <input type="checkbox" id="abc3" name="course"> Java
+                <input type="checkbox" id="abc3" name="course"> C++ <br><br>
+                <label for="cars">Choose a course:</label>
+<select id="HTML" name="HTML">
+  <option value="HTML">HTML</option>
+  <option value="CSS">CSS</option>
+  <option value="JAVA">JAVA</option>
+  <option value="PYTHON">PYTHON</option>
+</select><br>
+<br>
+<label for="">Upload Your File</label> 
+        <input type="submit" value="Submit"> <br>
+            </div>
+        </fieldset><br>
+        <input type="file">    
+    <script>
+        document.getElementById('PLACEMENT').addEventListener('submit',function(e){
+            e.preventDefault();
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const gender = document.querySelector('input[name="gender"]:checked')?.value;
+
+            console.log("Full Name:", name);
+            console.log("Gender:", gender);
+            console.log("Email:", email);
+        })
+    </script>
+    </div>
+</body>
+</html>
